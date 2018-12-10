@@ -1,1 +1,1 @@
-Welcome to the handwaver wiki!
+Welcome to the HandWaver wiki!
