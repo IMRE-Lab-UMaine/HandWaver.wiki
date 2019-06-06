@@ -5,8 +5,8 @@ Gestures are currently being redone so that they are no longer defined by the ha
 ---
 ## Layers
 There are 3 layers to the gesture system.
-*The base layer adds support for hardware by using their specific APIs to grab the input from the sources and feed it into the next layers by adding their inputs to the relevant parts of the Imre gestures struct
-*The middle layer defines states of the body. For example: defining whether a finger is extended or not.
-*The Top Layer uses the definitions from the middle layer to give functionality to the gestures when performed in certain contexts.
+* The base layer adds support for hardware by using their specific APIs to grab the input from the sources and feed it into the next layers by adding their inputs to the relevant parts of the Imre gestures struct
+* The middle layer defines states of the body. For example: defining whether a finger is extended or not.
+* The Top Layer uses the definitions from the middle layer to give functionality to the gestures when performed in certain contexts.
 ---
 updated 6/6/2019
