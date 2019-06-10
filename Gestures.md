@@ -6,6 +6,8 @@ To track the progress on this issue [go here](https://github.com/maine-imre/hand
 
 ## Table of Contents
 * [Layers](https://github.com/maine-imre/handwaver/wiki/Gestures#layers)
+* [Hardware](https://github.com/maine-imre/handwaver/wiki/Gestures#hardware)
+* [Definitions for Gestures](https://github.com/maine-imre/handwaver/wiki/Gestures#definitions-for-gestures)
 
 ---
 
@@ -17,6 +19,19 @@ There are 3 layers to the gesture system.
 
 ---
 
+## Hardware
+* OSVR
+     Allows easy setup and use of multiple VR hardware brands and types.
+* Aristo
+     Vive Pro hand tracking
+* Leap Motion
+     Hand tracking with a small peripheral device
 
+---
+
+## Definitions for Gestures
+* Grasp
+     this is a state of the hand where both the thumb and index finger have their fingertips brought together. The other fingers do not have a specific state that is required. There is a "closeness" value which looks at how close the fingertips have to be before the grasp is initiated. Tweaking this value changes how easy or how hard it is to grasp something by changing the precision of the grasping and how large the radius is that grasping occurs within.
+---
 ---
 updated 6/6/2019
