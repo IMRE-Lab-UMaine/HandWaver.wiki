@@ -8,6 +8,7 @@ To track the progress on this issue [go here](https://github.com/maine-imre/hand
 * [Layers](https://github.com/maine-imre/handwaver/wiki/Gestures#layers)
 * [Hardware](https://github.com/maine-imre/handwaver/wiki/Gestures#hardware)
 * [Definitions for Gestures](https://github.com/maine-imre/handwaver/wiki/Gestures#definitions-for-gestures)
+     * [Grasp](https://github.com/maine-imre/handwaver/wiki/Gestures#grasp)
 
 ---
 
