@@ -21,11 +21,11 @@ There are 3 layers to the gesture system.
 ---
 
 ## Hardware
-* OSVR
+* OSVR  
      Allows easy setup and use of multiple VR hardware brands and types.
-* Aristo
+* Aristo  
      Vive Pro hand tracking
-* Leap Motion
+* Leap Motion  
      Hand tracking with a small peripheral device
 
 ---
