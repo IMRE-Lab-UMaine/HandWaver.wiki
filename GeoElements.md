@@ -25,3 +25,11 @@ GeoElement is a **IComponentData** struct that contains the following:
   * defined by two points `Deps[0]`, the center point, and `Deps[1]`, the edge point.
 * Circle
   * defined by two points `Deps[0]`,the center point, and `Deps[1]`, the edge point, and a normal direction stored in `F0`
+
+# Steps to implement new type
+1. Add type to enum `ElementType` defined within `GeoElement.cs` at the end of the list.
+1. Define Deps and F0 usage such that the object can be defined exclusively using that data.
+1. Document this definition above.
+1. Add cases to the `UpdateGeoElement(GeoElement e)` function within `HandWaverServerSocket.cs`.
+1. Define function within `GeoElementRenderLib.cs` that accepts input of data and outputs mesh of object.
+1. Link render function within the render system script.
