@@ -32,4 +32,5 @@ GeoElement is a **IComponentData** struct that contains the following:
 1. Document this definition above.
 1. Add cases to the `UpdateGeoElement(GeoElement e)` function within `HandWaverServerSocket.cs`.
 1. Define function within `GeoElementRenderLib.cs` that accepts input of data and outputs mesh of object.
+1. Define function within `GeoElementProximityLib.cs` accepts input of a position and outputs a float3 position of the closest point on the manifold.
 1. Link render function within the render system script.
